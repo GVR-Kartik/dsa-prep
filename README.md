@@ -79,3 +79,7 @@ src/registry/ProblemRegistry.java
 Step 3: Compile and Run Again
 javac src/**/*.java
 java -cp src Main
+
+In bash 
+javac -d out $(find src -name "*.java")
+java -cp out Main
